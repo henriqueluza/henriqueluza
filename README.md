@@ -13,6 +13,9 @@ Estudante de Engenharia da Computação @ CEUB - Brasília, Brazil
 **Backend**
 <p>
   <img src="https://skillicons.dev/icons?i=spring,nestjs,fastapi,dotnet" />
+  <img height="48" src="https://cdn.jsdelivr.net/npm/aws-icons@3.3.0/icons/architecture-service/AWSLambda.svg" alt="AWS Lambda" title="AWS Lambda" />
+  <img height="48" src="https://cdn.jsdelivr.net/npm/aws-icons@3.3.0/icons/architecture-service/AmazonAPIGateway.svg" alt="Amazon API Gateway" title="Amazon API Gateway" />
+  <img height="48" src="https://cdn.jsdelivr.net/npm/aws-icons@3.3.0/icons/architecture-service/AmazonCognito.svg" alt="Amazon Cognito" title="Amazon Cognito" />
 </p>
 
 **Frontend**
@@ -22,12 +25,16 @@ Estudante de Engenharia da Computação @ CEUB - Brasília, Brazil
 
 **Cloud & Deploy**
 <p>
-  <img src="https://skillicons.dev/icons?i=gcp,firebase,azure" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,firebase,azure" />
+  <img height="48" src="https://skills.syvixor.com/api/icons?i=railway" alt="Railway" title="Railway" />
+  <img height="48" src="https://cdn.jsdelivr.net/npm/aws-icons@3.3.0/icons/architecture-service/AmazonSimpleStorageService.svg" alt="Amazon S3" title="Amazon S3" />
+  <img height="48" src="https://cdn.jsdelivr.net/npm/aws-icons@3.3.0/icons/architecture-service/AmazonCloudFront.svg" alt="Amazon CloudFront" title="Amazon CloudFront" />
+  <img height="48" src="https://cdn.jsdelivr.net/npm/aws-icons@3.3.0/icons/architecture-service/AmazonRoute53.svg" alt="Amazon Route 53" title="Amazon Route 53" />
 </p>
 
 **Banco de Dados**
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres" />
+  <img src="https://skillicons.dev/icons?i=postgres,dynamodb" />
 </p>
 
 **DevOps**
@@ -38,6 +45,7 @@ Estudante de Engenharia da Computação @ CEUB - Brasília, Brazil
 **Observabilidade**
 <p>
   <img src="https://skillicons.dev/icons?i=grafana" />
+  <img height="48" src="https://cdn.jsdelivr.net/npm/aws-icons@3.3.0/icons/architecture-service/AmazonCloudWatch.svg" alt="Amazon CloudWatch" title="Amazon CloudWatch" />
 </p>
 
 ### 📊 Stats
